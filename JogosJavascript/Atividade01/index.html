@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Jogo do Número Secreto</title>
+</head>
+<body>
+
+<h1>Jogo do Número Secreto</h1>
+
+<script>
+    let numeroSecreto = Math.floor(Math.random() * 20) + 1;
+    let tentativa;
+
+    while (tentativa != numeroSecreto) {
+
+        tentativa = parseInt(prompt("Adivinhe o número de 1 a 20:"));
+
+        if (tentativa > numeroSecreto) {
+            alert("O número secreto é MENOR.");
+        } 
+        else if (tentativa < numeroSecreto) {
+            alert("O número secreto é MAIOR.");
+        } 
+        else {
+            alert("Congratulations! Você acertou o número: " + numeroSecreto);
+        }
+    }
+</script>
+
+</body>
+</html>

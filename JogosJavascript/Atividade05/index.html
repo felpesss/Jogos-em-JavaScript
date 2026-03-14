@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Soma da Série</title>
+</head>
+<body>
+
+<script>
+
+let n = parseInt(prompt("Digite a quantidade de termos:"));
+
+let numero = "";
+let soma = 0;
+let serie = "";
+
+for (let i = 1; i <= n; i++) {
+
+    numero += "1"; 
+    soma += parseInt(numero);
+
+    serie += numero;
+
+    if (i < n) {
+        serie += " + ";
+    }
+}
+
+console.log(serie);
+console.log("A soma de todos os termos é: " + soma);
+
+</script>
+
+</body>
+</html>

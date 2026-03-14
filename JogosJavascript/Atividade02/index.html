@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<script>
+
+let usuario = prompt("Escolha: pedra, papel ou tesoura");
+
+let numero = Math.floor(Math.random() * 3);
+
+let máquina;
+
+if (numero === 0){
+    máquina = "pedra";
+}
+else if (numero === 1){
+    máquina = "papel";
+}
+else{
+    máquina = "tesoura";
+}
+
+console.log("Usuário escolheu: " + usuario);
+console.log("Máquina escolheu: " + máquina);
+
+if (usuario === máquina){
+    console.log("O jogo deu empate!");
+}
+else if (
+    (usuario === "pedra" && máquina === "tesoura") ||
+    (usuario === "papel" && máquina === "pedra") ||
+    (usuario === "tesoura" && máquina === "papel")
+){
+    console.log("Você venceu!");
+}
+else{
+    console.log("A máquina venceu!");
+}
+
+</script>
+
+</body>
+</html>
